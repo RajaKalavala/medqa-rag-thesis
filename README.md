@@ -133,6 +133,10 @@ writes outputs to `results/`.
    (LIME/SHAP) → error taxonomy → final synthesis and ranking. Each
    `*_ragas.ipynb` runs RAGAS evaluation for its experiment.
 
+## Application (`app/`)
+
+The [`app/`](app/) folder holds the packaged Python version of the study (`medqa-rag`): the four RAG pipelines, evaluation runner, config, tests and deployment files, moved here from the former `medqa-thesis-app` repo so the whole thesis lives in one place. See [`app/README.md`](app/README.md) to run it.
+
 ## Setup
 
 ```bash
